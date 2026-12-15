@@ -11,6 +11,7 @@
 [![Почта](https://img.shields.io/badge/mail@robius.ru-0f172a?style=flat-square&logo=maildotru&logoColor=white)](mailto:mail@robius.ru)
 [![Локация](https://img.shields.io/badge/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-0f172a?style=flat-square&logo=googlemaps&logoColor=white)](#)
 [![Open Source](https://img.shields.io/badge/open%20source-lostfound-0f172a?style=flat-square&logo=github&logoColor=white)](https://github.com/ROBIUS-RU/lostfound)
+[![Demo](https://img.shields.io/badge/demo-poterya.duckdns.org-0f766e?style=flat-square&logo=googlechrome&logoColor=white)](https://poterya.duckdns.org)
 
 </div>
 
@@ -38,7 +39,7 @@ flowchart LR
 
 | Проект | Что это | Стек |
 | :--- | :--- | :--- |
-| **[lostfound](https://github.com/ROBIUS-RU/lostfound)**<br><sub>публичный</sub> | Бюро находок вуза: анонимные чаты, токены только в браузере, self-hosted | JavaScript |
+| **[lostfound](https://github.com/ROBIUS-RU/lostfound)** · [demo](https://poterya.duckdns.org)<br><sub>публичный</sub> | Бюро находок вуза: анонимные чаты, токены только в браузере, self-hosted | JavaScript |
 | **kino** | Движок стриминга для Stremio: полноценный libtorrent и HLS-транскод в одном контейнере | Python · Docker · NVENC |
 | **vpn-core** | Ядро VPN-пула: проверка узлов L0–L5, score и экспорт подписок | Python · Flask |
 | **HPI** | Платформа оценки человеческого потенциала: диагностика, Pro-опросы, личный кабинет | React · TypeScript |
