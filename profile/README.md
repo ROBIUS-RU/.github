@@ -9,7 +9,7 @@
 
 [![Сайт](https://img.shields.io/badge/robius.ru-0f172a?style=flat-square&logo=googlechrome&logoColor=white)](https://robius.ru)
 [![Почта](https://img.shields.io/badge/mail@robius.ru-0f172a?style=flat-square&logo=maildotru&logoColor=white)](mailto:mail@robius.ru)
-[![Локация](https://img.shields.io/badge/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-0f172a?style=flat-square&logo=googlemaps&logoColor=white)](#)
+![Локация](https://img.shields.io/badge/%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F-0f172a?style=flat-square&logo=googlemaps&logoColor=white)
 [![Open Source](https://img.shields.io/badge/open%20source-lostfound-0f172a?style=flat-square&logo=github&logoColor=white)](https://github.com/ROBIUS-RU/lostfound)
 [![Demo](https://img.shields.io/badge/demo-poterya.duckdns.org-0f766e?style=flat-square&logo=googlechrome&logoColor=white)](https://poterya.duckdns.org)
 
@@ -19,10 +19,12 @@
 
 ## Чем занимаемся
 
-| | |
+| Направление | Что делаем |
 | :--- | :--- |
-| **🏗️ Инфраструктура**<br>Edge и TLS, VPN, k3s, виртуализация, хранение, мониторинг и резервные копии. Всё как код — с проверкой восстановления. | **🧩 Продукты**<br>Стриминговый движок, VPN-платформа, веб-сервисы и внутренние инструменты, которые мы сами используем каждый день. |
-| **🔐 Безопасность**<br>FreeIPA и LDAP, TOTP, минимальные привилегии, раздельные учётки и плановая ротация секретов. | **🤖 AI и автоматизация**<br>Локальные LLM, агенты, MCP-инструменты и автоматизация рутины без внешних SaaS. |
+| **🏗️ Инфраструктура** | Edge и TLS, VPN, k3s, виртуализация, хранение, мониторинг и резервные копии. Всё как код — с проверкой восстановления. |
+| **🧩 Продукты** | Стриминговый движок, VPN-платформа, веб-сервисы и внутренние инструменты, которые мы сами используем каждый день. |
+| **🔐 Безопасность** | FreeIPA и LDAP, TOTP, минимальные привилегии, раздельные учётки и плановая ротация секретов. |
+| **🤖 AI и автоматизация** | Локальные LLM, агенты, MCP-инструменты и автоматизация рутины без внешних SaaS. |
 
 ## Как это устроено
 
@@ -74,6 +76,7 @@ flowchart LR
 
 - 🌐 Сайт: [robius.ru](https://robius.ru)
 - ✉️ Почта: [mail@robius.ru](mailto:mail@robius.ru)
+- 🔐 Политика безопасности: [SECURITY.md](https://github.com/ROBIUS-RU/.github/blob/main/SECURITY.md)
 - 🐙 Публичные репозитории и issue: [github.com/ROBIUS-RU](https://github.com/ROBIUS-RU)
 
 > По вопросам безопасности пишите на почту — пожалуйста, не открывайте публичный issue.
