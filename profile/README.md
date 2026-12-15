@@ -47,6 +47,8 @@ flowchart LR
 | **HPI** | Платформа оценки человеческого потенциала: диагностика, Pro-опросы, личный кабинет | React · TypeScript |
 | **Infra as Code** | Ansible, Caddy, FreeIPA, k3s, мониторинг и бэкапы лаборатории | Ansible · Linux |
 
+<sub>Публичный проект — только `lostfound`; остальные репозитории внутренние и доступны участникам организации.</sub>
+
 ## Стек
 
 <div align="center">
